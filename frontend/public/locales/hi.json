@@ -1,0 +1,19 @@
+{
+    "welcome": "सब्जीकार्ड में आपका स्वागत है",
+    "search_placeholder": "सब्जियां खोजें...",
+    "categories": "श्रेणियां",
+    "featured_products": "विशेष उत्पाद",
+    "add_to_cart": "कार्ट में जोड़ें",
+    "cart": "कार्ट",
+    "checkout": "चेकआउट",
+    "pincode_check": "पिनकोड जांचें",
+    "enter_pincode": "पिनकोड दर्ज करें",
+    "address": "डिलीवरी का पता",
+    "place_order": "ऑर्डर दें",
+    "total": "कुल",
+    "items": "आइटम",
+    "languages": {
+        "en": "English",
+        "hi": "हिंदी"
+    }
+}

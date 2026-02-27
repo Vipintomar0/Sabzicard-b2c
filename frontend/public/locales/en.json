@@ -1,0 +1,19 @@
+{
+    "welcome": "Welcome to Sabzicard",
+    "search_placeholder": "Search for vegetables...",
+    "categories": "Categories",
+    "featured_products": "Featured Products",
+    "add_to_cart": "Add to Cart",
+    "cart": "Cart",
+    "checkout": "Checkout",
+    "pincode_check": "Check Pincode",
+    "enter_pincode": "Enter Pincode",
+    "address": "Delivery Address",
+    "place_order": "Place Order",
+    "total": "Total",
+    "items": "items",
+    "languages": {
+        "en": "English",
+        "hi": "हिंदी"
+    }
+}
